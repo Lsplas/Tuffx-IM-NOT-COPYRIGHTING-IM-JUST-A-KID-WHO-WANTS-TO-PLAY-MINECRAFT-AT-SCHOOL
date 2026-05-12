@@ -1,0 +1,2 @@
+# Tuffx-IM-NOT-COPYRIGHTING-IM-JUST-A-KID-WHO-WANTS-TO-PLAY-MINECRAFT-AT-SCHOOL
+A downloadable ZIP or GitHub-ready repo with build scripts and READMEA downloadable ZIP or GitHub-ready repo with build scripts and READMEA downloadable ZIP or GitHub-ready repo with build scripts and READMEA downloadable ZIP or GitHub-ready repo with build scripts and READMEA downloadable ZIP or GitHub-ready repo with build scripts 
